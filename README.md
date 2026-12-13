@@ -14,8 +14,6 @@ The pre-launch command (Edit → Settings → Custom commands) is:
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Krazyphishify/mega-pack/main/pack.toml
 ```
 
-Server: 192.168.1.28:25569
-
 ## Updating the pack (maintainers)
 
 Get the `packwiz` CLI (`go install github.com/packwiz/packwiz@latest`), then:
