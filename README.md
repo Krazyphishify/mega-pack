@@ -6,7 +6,7 @@ Minecraft **1.21.1**, **NeoForge 21.1.268**. It's a [packwiz](https://packwiz.in
 
 1. Download [`instance/Mega-Pack.zip`](https://github.com/Krazyphishify/mega-pack/raw/main/instance/Mega-Pack.zip).
 2. In Prism: **Add Instance → Import → choose the zip → OK**.
-3. Launch it. The first launch downloads all the mods, which takes a minute or two. After that, each launch only fetches whatever changed.
+3. Launch it. The instance is set to use up to 8 GB of RAM (Edit → Settings → Java to change it). The first launch downloads all the mods, which takes a minute or two. After that, each launch only fetches whatever changed.
 
 The pre-launch command (Edit → Settings → Custom commands) is:
 
