@@ -1,0 +1,12 @@
+name = "Sporadic Screenshot"
+filename = "sporadicscreenshot-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/VzKVxMpS/versions/TPfLFQ6M/sporadicscreenshot-1.0.1.jar"
+hash-format = "sha512"
+hash = "741102f9b845f8c9296b74271494fb125391cac028402b77f08bb202e687ca0326681598f4059cf460136e2bac7739498857304c29d673e7e59895e62cc7436e"
+
+[update.modrinth]
+mod-id = "VzKVxMpS"
+version = "TPfLFQ6M"

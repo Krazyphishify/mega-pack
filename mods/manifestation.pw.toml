@@ -1,0 +1,8 @@
+name = "manifestation"
+filename = "manifestation-neoforge-1.21.1-2.2.2+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/manifestation-neoforge-1.21.1-2.2.2%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "5d597afd6e0ccf7ace2a1cd408b3e433c99d538733e7c8ae9f0c32ae5c36f5cd"

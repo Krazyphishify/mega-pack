@@ -1,0 +1,8 @@
+name = "hexportation"
+filename = "hexportation-neoforge-1.21.1-0.0.3+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/hexportation-neoforge-1.21.1-0.0.3%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "0cd1cc2449701431d0a397644ec855febf20ef4cdf2911d3b208420d064684ed"

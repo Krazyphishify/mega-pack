@@ -1,0 +1,13 @@
+name = "Mega Pack"
+author = "Krazyphishify"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "aa8c0b80b9499fbd701a3fb9337d9249141f4d76ae8047194b89cdd593fe02f5"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

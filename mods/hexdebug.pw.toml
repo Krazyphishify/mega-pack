@@ -1,0 +1,8 @@
+name = "hexdebug"
+filename = "hexdebug-neoforge-1.21.1-0.9.1+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/hexdebug-neoforge-1.21.1-0.9.1%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "578949e91eccb7debef6cccecac409e4da554fe4280f06905ce0527c46c52e39"

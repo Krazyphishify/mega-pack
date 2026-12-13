@@ -1,0 +1,8 @@
+name = "hexcellular"
+filename = "hexcellular-neoforge-1.21.1-1.1.1+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/hexcellular-neoforge-1.21.1-1.1.1%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "1f6c5cdaf7c62aaccdfe3be29dfb21f4f73d661e407bee6ac0eeba24efa8b178"

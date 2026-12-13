@@ -1,0 +1,12 @@
+name = "VinURL"
+filename = "vinurl-2.6.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5PsMUIsq/versions/VPrh5CCo/vinurl-2.6.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "c9b5ea885b51887cd41e261b41399a823c212c7e172c0250c2832da079ef72066bf7e531c616cc4cb2966d3d8b271a381f43d2b9746031cf391f6772a2916020"
+
+[update.modrinth]
+mod-id = "5PsMUIsq"
+version = "VPrh5CCo"

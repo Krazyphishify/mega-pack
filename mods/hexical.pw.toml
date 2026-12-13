@@ -1,0 +1,8 @@
+name = "hexical"
+filename = "hexical-neoforge-1.21.1-2.1.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/hexical-neoforge-1.21.1-2.1.0%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "d3a43c8c30eae8b3149de51ec787fe704447a2daf42e6cc1a175bdf9ca535ae6"

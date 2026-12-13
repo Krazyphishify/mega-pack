@@ -1,0 +1,12 @@
+name = "Smart Particles"
+filename = "smart_particles-21.8.10.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/l8rWP4Tc/versions/bsUPkcRL/smart_particles-21.8.10.jar"
+hash-format = "sha512"
+hash = "d291d94be533abe673457dab7483ec5e3a1c6ddba67f5048d06a548ab70a7bb930c3682754b8bfc37edcc85ccc5b8e98f15294adbea77a6b528ce1ae41e282d5"
+
+[update.modrinth]
+mod-id = "l8rWP4Tc"
+version = "bsUPkcRL"

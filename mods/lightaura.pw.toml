@@ -1,0 +1,12 @@
+name = "LightAura"
+filename = "LightAura-8.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MNQ8PfgX/versions/PAfwLSeG/LightAura-8.1.0.jar"
+hash-format = "sha512"
+hash = "a33381b1eaf15556b24b6964aeae8056a07d8f4cad11272f635842d9fd505baf4372642edc459099aa38eda8597e4125d07484608c239948d32807f19fcc72e6"
+
+[update.modrinth]
+mod-id = "MNQ8PfgX"
+version = "PAfwLSeG"

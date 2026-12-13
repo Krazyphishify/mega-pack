@@ -1,0 +1,8 @@
+name = "lessertp"
+filename = "lessertp-neoforge-1.21.1-1.0.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/lessertp-neoforge-1.21.1-1.0.0%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "37ed0b5ee3d495403f4c1facccecee2f762028fdc98a12f17a4b1a867191669e"

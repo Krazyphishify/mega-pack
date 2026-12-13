@@ -1,0 +1,12 @@
+name = "Better Shulkers"
+filename = "bettershulkers-neoforge-1.1.0+mc1.21.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/klQIi2Fg/versions/lI0JHVrb/bettershulkers-neoforge-1.1.0%2Bmc1.21.0.jar"
+hash-format = "sha512"
+hash = "19f139d4b33e41cc34661f182b641923e589de485a26e195de993128460ce394ed641b040832006228c69493bcc77fe31abb1d6259da925e91c9fe441b518526"
+
+[update.modrinth]
+mod-id = "klQIi2Fg"
+version = "lI0JHVrb"

@@ -1,0 +1,12 @@
+name = "Toasty's Stardew Delight"
+filename = "stardew_delight-1.0.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/39K6xgYF/versions/pljzKRqE/stardew_delight-1.0.2-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "95673e6192c2af50efd99ec887aa9088034950f25cffb30e51fc6316ec2b3bb520d8cee9413f7edca5070e8ff4a4fad25f8b1aa4e9354c816d746121f2b3a795"
+
+[update.modrinth]
+mod-id = "39K6xgYF"
+version = "pljzKRqE"

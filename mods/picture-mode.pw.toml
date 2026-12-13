@@ -1,0 +1,12 @@
+name = "Picture Mode"
+filename = "picturemode-neoforge-1.1.8+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kFU5UCQz/versions/GoEQFc6b/picturemode-neoforge-1.1.8%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "acea084bef747134e80384bb6d4e7d5ccff635eb2288ffce8e386038d5d703b91a841c8ed7242d6ae45ed3e4f6c2baa65c850d7f401b7cbe8c0029c511bec296"
+
+[update.modrinth]
+mod-id = "kFU5UCQz"
+version = "GoEQFc6b"

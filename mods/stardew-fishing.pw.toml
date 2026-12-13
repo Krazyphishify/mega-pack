@@ -1,0 +1,12 @@
+name = "Stardew Fishing"
+filename = "stardew_fishing-3.8-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Rw1Ylmn4/versions/O7sS0wbs/stardew_fishing-3.8-1.21.1.jar"
+hash-format = "sha512"
+hash = "475f014256b3d087dfd76e1ac2d1560be505284c55ee451a9786f8a95371417f921449b81e189d63630b2a82fc141bbb264067036878b625d843a8a312717fa4"
+
+[update.modrinth]
+mod-id = "Rw1Ylmn4"
+version = "O7sS0wbs"

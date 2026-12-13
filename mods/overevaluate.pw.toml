@@ -1,0 +1,8 @@
+name = "overevaluate"
+filename = "overevaluate-neoforge-1.21.1-1.0.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/overevaluate-neoforge-1.21.1-1.0.0%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "6189b8b1154b20a05e5e4334cf95fc8b5803a0b8d6d8090fa38301fe20dc066a"

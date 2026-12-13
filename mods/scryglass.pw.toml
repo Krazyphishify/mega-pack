@@ -1,0 +1,8 @@
+name = "scryglass"
+filename = "scryglass-neoforge-1.21.1-1.0.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/scryglass-neoforge-1.21.1-1.0.0%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "3b685123b8410df3fa6656ac7e4c0249294bda693a4f1ad3df2ae4a6b232c132"

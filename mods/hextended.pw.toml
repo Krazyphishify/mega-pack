@@ -1,0 +1,8 @@
+name = "hextended"
+filename = "hextended-neoforge-1.21.1-1.1.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/hextended-neoforge-1.21.1-1.1.0%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "f7c8eb9f2daa2cf848f72deb094ed441334982cb781a62f08f6d896e9df5d8b3"
