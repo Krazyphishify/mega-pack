@@ -414,7 +414,7 @@ metafile = true
 
 [[files]]
 file = "mods/hexical.pw.toml"
-hash = "ecb7beb87ff200a4f2586b868454cc884d2eb334d5af94f101cf2d56a6d7fa93"
+hash = "6a2bd82dd8901208549a2202663d3f542b8b3362c13f0db12b25fe99d3382fcb"
 metafile = true
 
 [[files]]
