@@ -1,8 +1,8 @@
 name = "hexcessible"
-filename = "hexcessible-neoforge-1.21.1-0.3.2-devel+neoforge-1.21.1.jar"
+filename = "hexcessible-neoforge-1.21.1-0.3.3-devel+neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/hexcessible-neoforge-1.21.1-0.3.2-devel%2Bneoforge-1.21.1.jar"
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.14/hexcessible-neoforge-1.21.1-0.3.3-devel%2Bneoforge-1.21.1.jar"
 hash-format = "sha256"
-hash = "af9a4680e3399b2b0fa3fbec98f8d4a557f01f9b06082272699f759a6a45d46f"
+hash = "829c341da47ccffbb4ea114c9bf67e524ecfd0623499cd4c27e88a0485a3b3dc"
