@@ -1002,3 +1002,11 @@ metafile = true
 file = "mods/yungs-better-witch-huts.pw.toml"
 hash = "796eddd01a19761dc59337ac0a6c81c5c50574804a13ef9ad6720bfa3393b2e7"
 metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/mega_pack_fixes/data/cnbridge/recipe/dimensional_drive.json"
+hash = "d49135196f515d2ba77cf13c7abec12135fb5030a8d2f500a9760a81d8a3c4a3"
+
+[[files]]
+file = "moonlight-global-datapacks/mega_pack_fixes/pack.mcmeta"
+hash = "f42472797ff9591300e55f750f1570c9adea284d12ce8e6a69081f33ad7f038b"
