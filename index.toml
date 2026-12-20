@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "5386763a89493ea2c4ab581e66ace9317641e4c6c5f094769b13e83b1f6be7aa"
+metafile = true
+
+[[files]]
 file = "mods/adventurers-harness.pw.toml"
 hash = "80599225a7053082b168ad71ce9ce2da1097249c741b2c1bba10d91f9dc3ed62"
 metafile = true
@@ -8,6 +13,11 @@ metafile = true
 [[files]]
 file = "mods/aeronautics-hot-air-fix.pw.toml"
 hash = "eea6e84af661e1214f739dabcc1a4ad1fed0afd31028d2c33c7a640669e4a06c"
+metafile = true
+
+[[files]]
+file = "mods/aether.pw.toml"
+hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
 metafile = true
 
 [[files]]
@@ -38,6 +48,11 @@ metafile = true
 [[files]]
 file = "mods/arsdelight.pw.toml"
 hash = "0dcac9882b1cf704e1342fc200a207c0087161e60e8637d108231c7a23f35815"
+metafile = true
+
+[[files]]
+file = "mods/azimuth-api.pw.toml"
+hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
 metafile = true
 
 [[files]]
@@ -151,6 +166,11 @@ hash = "d69d5409819c898096d35e956cc0d279a357e24b4f792bb7250f208645684d4f"
 metafile = true
 
 [[files]]
+file = "mods/common-storage-lib.pw.toml"
+hash = "973d189eb0bb8a514bebc50e78bdbcc5f9e7b3d4869b3a9718ca63ca3afff215"
+metafile = true
+
+[[files]]
 file = "mods/connector.pw.toml"
 hash = "126080c09c4fbd8c1afc9ada2fd9511efe0f61ceeefd02d32e782e918fa29550"
 metafile = true
@@ -196,6 +216,11 @@ hash = "bb766164c5698cc33aae154098b41f46d28d12c36a1f699b491c8d47cd2f8fe9"
 metafile = true
 
 [[files]]
+file = "mods/create-bits-n-bobs.pw.toml"
+hash = "2aa588c0760e81c40fae4df29e14643ddb19d40474bf177206a8f687e70b953e"
+metafile = true
+
+[[files]]
 file = "mods/create-ccbr.pw.toml"
 hash = "fc1f48024578276d6b7758c92c3f606f05a149662e938b9e48a9bffef900062c"
 metafile = true
@@ -223,6 +248,11 @@ metafile = true
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "7a7743852e044c84e7bfb7c0e1af1ab6160a92b80fa9a5b0bf9ed4151f844051"
+metafile = true
+
+[[files]]
+file = "mods/create-northstar-aeronautics-compatibility.pw.toml"
+hash = "408bc205d7c23a5803266f69f57921bc014814d9a62927f6221e611c8cb7f9f5"
 metafile = true
 
 [[files]]
@@ -453,6 +483,11 @@ hash = "d9fdbd08d3b8d7a86e16186b8d23825f26f6ea22b487de2a7606f33c99fc8c5a"
 metafile = true
 
 [[files]]
+file = "mods/immersiveengineering.pw.toml"
+hash = "91875c996a9958aeea794843fb449915218625f52aaf0234ccd1faffa887e277"
+metafile = true
+
+[[files]]
 file = "mods/inline.pw.toml"
 hash = "79f1d26dfa1339047bacba9694f108a0627c67651ac2149fbcdf00e15be3d105"
 metafile = true
@@ -532,6 +567,16 @@ hash = "0d6cb3ce59a33fbf3f629b930e6c601ba5e3ba7bb62ab62d830ed7c4ece29157"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-x-create-northstar.pw.toml"
+hash = "4043aa1e46a2e5621839550e814b391d6cf681f473b504034bf3a89930a23f97"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "42061fd570a0b7a8063c0860056c6391593190caa0f12d3b49105e52a56817fe"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "e9ec005ec8251aadbdc7377d4e754423da0cea80f2553a7ad738a7503b66cc0a"
 metafile = true
@@ -593,6 +638,11 @@ metafile = true
 [[files]]
 file = "mods/no-resource-pack-warnings-forge.pw.toml"
 hash = "3b0c2b0df92877d99e4fb589c7dcab3162a322d1e23e489077c4038aa26a5c90"
+metafile = true
+
+[[files]]
+file = "mods/northstar-redux.pw.toml"
+hash = "99a253829321625f67fdd2cacee857c4c4569c9a6a14e7adb0eed6ca7ea02dd3"
 metafile = true
 
 [[files]]
@@ -677,6 +727,21 @@ metafile = true
 [[files]]
 file = "mods/rapid-leaf-decay.pw.toml"
 hash = "24c7b38f04f119564a22a4f5eb01de1a03b09d2a1dfa43a7b0196058feac2bca"
+metafile = true
+
+[[files]]
+file = "mods/recipe-integration.pw.toml"
+hash = "30d29695511ea652621bb491932812ed370bb8ec2b7f216014a8e163c8df0520"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
 metafile = true
 
 [[files]]
@@ -802,6 +867,11 @@ metafile = true
 [[files]]
 file = "mods/stardew-fishing.pw.toml"
 hash = "7ea8b7b73589933ae18c6afab3132ba9d9b14a8644fd647fbe7071ce7a7d3c4a"
+metafile = true
+
+[[files]]
+file = "mods/strut-your-stuff.pw.toml"
+hash = "aa89e067824ca42d818a81a6d02ce5296ce662d834c35dd2ff0d81189d3bc3f9"
 metafile = true
 
 [[files]]
