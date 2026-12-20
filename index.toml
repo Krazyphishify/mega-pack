@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/betterdays-common.toml"
+hash = "28cfb1503a0214556eaa53c8c9e996998e2c3d6acc84b4c15ce82738804985e7"
+
+[[files]]
 file = "mods/ad-astra.pw.toml"
 hash = "5386763a89493ea2c4ab581e66ace9317641e4c6c5f094769b13e83b1f6be7aa"
 metafile = true
@@ -78,6 +82,11 @@ metafile = true
 [[files]]
 file = "mods/better-third-person.pw.toml"
 hash = "4398492b29832e357db2caa5e9d5d3e7cc9073909ca25a1465b126006b3bb1ba"
+metafile = true
+
+[[files]]
+file = "mods/betterdays.pw.toml"
+hash = "f567df6f58cbb28cd6e28dfa72dde29ed8c787afc6e4694c797b0896fa07c8f6"
 metafile = true
 
 [[files]]
