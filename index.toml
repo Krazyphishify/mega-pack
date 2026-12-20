@@ -1010,3 +1010,11 @@ hash = "e5876779bac354d7f7bed7dc2c51ad366ebd0e4f425a82fc64b3439941ff786e"
 [[files]]
 file = "moonlight-global-datapacks/immersive_modded_portals/pack.mcmeta"
 hash = "95c4a6f8aa1ebeac8786c892ec6a663b7ca1b1ad09db3ea476c055de974cd9f8"
+
+[[files]]
+file = "moonlight-global-datapacks/mega_pack_fixes/data/cnbridge/recipe/dimensional_drive.json"
+hash = "d49135196f515d2ba77cf13c7abec12135fb5030a8d2f500a9760a81d8a3c4a3"
+
+[[files]]
+file = "moonlight-global-datapacks/mega_pack_fixes/pack.mcmeta"
+hash = "f42472797ff9591300e55f750f1570c9adea284d12ce8e6a69081f33ad7f038b"
