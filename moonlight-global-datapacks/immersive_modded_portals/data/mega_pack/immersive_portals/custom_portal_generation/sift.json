@@ -1,0 +1,13 @@
+{
+  "schema_version": "imm_ptl:v1",
+  "from": ["minecraft:overworld"],
+  "to": "the_sift:the_sift",
+  "form": {
+    "type": "imm_ptl:convert_conventional_portal",
+    "portal_block": "the_sift:sift_portal"
+  },
+  "trigger": {
+    "type": "imm_ptl:conventional_dimension_change"
+  },
+  "reversible": true
+}

@@ -488,6 +488,11 @@ hash = "d9fdbd08d3b8d7a86e16186b8d23825f26f6ea22b487de2a7606f33c99fc8c5a"
 metafile = true
 
 [[files]]
+file = "mods/immersive-portals-ce.pw.toml"
+hash = "371eaf5065411621271333e45c3f4c1a72f3e70f4c64980cc1a2244d5931f9c9"
+metafile = true
+
+[[files]]
 file = "mods/immersiveengineering.pw.toml"
 hash = "91875c996a9958aeea794843fb449915218625f52aaf0234ccd1faffa887e277"
 metafile = true
@@ -1002,3 +1007,15 @@ metafile = true
 file = "mods/yungs-better-witch-huts.pw.toml"
 hash = "796eddd01a19761dc59337ac0a6c81c5c50574804a13ef9ad6720bfa3393b2e7"
 metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/immersive_modded_portals/data/mega_pack/immersive_portals/custom_portal_generation/aether.json"
+hash = "9676cc933c84707e7af4a37dd02c0014943f7ce650fd4ebfa34a0369970c2e0c"
+
+[[files]]
+file = "moonlight-global-datapacks/immersive_modded_portals/data/mega_pack/immersive_portals/custom_portal_generation/sift.json"
+hash = "e5876779bac354d7f7bed7dc2c51ad366ebd0e4f425a82fc64b3439941ff786e"
+
+[[files]]
+file = "moonlight-global-datapacks/immersive_modded_portals/pack.mcmeta"
+hash = "1a7e5bd896fd5a2e5edcd666cb8c6af4ef41f53f1e36500ece85d395283f9f6b"

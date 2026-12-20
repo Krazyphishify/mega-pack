@@ -1,4 +1,4 @@
-name = "Mega Pack"
+name = "Mega Test Pack"
 author = "Krazyphishify"
 version = "1.0.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fff1a486ef06bc7e9e3b77eaebce749113a02b67eb61ad577a7fd9efc5b7ce45"
+hash = "8e5d42a083ed375f31554e926899898cad14f88645a6b0b168d58137ddcddb92"
 
 [versions]
 minecraft = "1.21.1"
