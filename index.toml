@@ -96,11 +96,6 @@ hash = "c649058cea1a82f510e45f0d51b4ffae7bc4ffdda564e459e4a0010d8eaba6b4"
 metafile = true
 
 [[files]]
-file = "mods/c2me-neoforge.pw.toml"
-hash = "aebacb8dc2e9fc3bad89e4ec3ca5e75b32784821198d07a6be8e9570fbf6de9c"
-metafile = true
-
-[[files]]
 file = "mods/caelus.pw.toml"
 hash = "b605f2421a8f04f1e822c1ec19a86f8cfc92fd88e3ac334a0d6b09c302a0933c"
 metafile = true
