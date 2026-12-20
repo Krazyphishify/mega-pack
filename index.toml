@@ -261,6 +261,11 @@ hash = "9954f54a73f420d38678105a44f7dca3b4f4f7e838e2eeeb316aafbe94185c07"
 metafile = true
 
 [[files]]
+file = "mods/create-split-the-atom.pw.toml"
+hash = "d0948a734be81a06172dba28e1be9903c3b7ea1c73a59455487da31c584e249b"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "067a87c37ba756516d5461b9c356130bbfa91a69b835f8e3738e218f9a5ed707"
 metafile = true
@@ -567,6 +572,21 @@ hash = "0d6cb3ce59a33fbf3f629b930e6c601ba5e3ba7bb62ab62d830ed7c4ece29157"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-additions.pw.toml"
+hash = "086e5173f9d4dd76196a67e6604b5787b5f17312a6c3db49b1651fe2d972fe16"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "0ec2ceb5602df266d2e07bdc0bc409cdd3d325a6b5136554787779cdf8057a27"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "efafea92ef966ffe7c3c31209b643a9bbcccb3a8a5a02347b49ff50e015980fe"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-x-create-northstar.pw.toml"
 hash = "4043aa1e46a2e5621839550e814b391d6cf681f473b504034bf3a89930a23f97"
 metafile = true
@@ -742,6 +762,11 @@ metafile = true
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
+file = "mods/ruminate.pw.toml"
+hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
 metafile = true
 
 [[files]]
