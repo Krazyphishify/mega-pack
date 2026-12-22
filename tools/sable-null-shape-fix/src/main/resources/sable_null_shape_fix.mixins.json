@@ -3,6 +3,11 @@
   "minVersion": "0.8",
   "package": "dev.megapack.sablefix.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["RapierVoxelColliderBakeryMixin"],
-  "injectors": { "defaultRequire": 0 }
+  "mixins": [
+    "RapierVoxelColliderBakeryMixin",
+    "BlockStateBaseNullShapeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
 }

@@ -5,8 +5,8 @@ license = "MIT"
 [[mods]]
 modId = "${mod_id}"
 version = "${mod_version}"
-displayName = "Sable Null Shape Fix"
-description = "Stops Sable crashing the server when a block reports no collision shape (treats it as empty)."
+displayName = "Mega Pack Shape Fix"
+description = "Stops crashes when a block reports no shape (Split the Atom brine/ichor-logged walls, and Sable). Uses the dry version of the block, or an empty shape."
 
 [[mixins]]
 config = "sable_null_shape_fix.mixins.json"
