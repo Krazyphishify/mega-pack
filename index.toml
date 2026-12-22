@@ -1041,3 +1041,23 @@ hash = "d49135196f515d2ba77cf13c7abec12135fb5030a8d2f500a9760a81d8a3c4a3"
 [[files]]
 file = "moonlight-global-datapacks/mega_pack_fixes/pack.mcmeta"
 hash = "f42472797ff9591300e55f750f1570c9adea284d12ce8e6a69081f33ad7f038b"
+
+[[files]]
+file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
+hash = "92b873f62ee5f13702757ed97e5dffc563c927a61cfc1a35204724b21790727a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-touch-ups.pw.toml"
+hash = "e6416f67a95570fe3683918f5fd9d58e9e58790c14f4aa658d61e3b59685f544"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-ultra-pbr.pw.toml"
+hash = "726bedc39f402ea6043e6dc87bd58f170837bdb5907fa0af9d20935798109f41"
+metafile = true
+
+[[files]]
+file = "resourcepacks/createnhancedisplay.pw.toml"
+hash = "d98375778f1e048f8af6c79a6cf4dd50314e5592739a154ba8bc82282dd79857"
+metafile = true
