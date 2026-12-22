@@ -660,6 +660,11 @@ hash = "1d284c4d920c97367e2febe0d4564cf33b41f94a6ad6eb3431b4cb3a15f249de"
 metafile = true
 
 [[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "748bdcbc7788a77881979189827f1baf3f6ef5fdaeb58b00e51e043c2c0abe39"
+metafile = true
+
+[[files]]
 file = "mods/no-enderman-grief.pw.toml"
 hash = "2e019a7996ce94ff1f25c82ad7c4f113bab4a165b1721771698232d3116c7314"
 metafile = true
