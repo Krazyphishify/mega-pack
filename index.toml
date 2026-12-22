@@ -526,11 +526,6 @@ hash = "ed85b2ed42beb6523223eef6f0ae397ed29f8059b2bf5aa08d8598de04865614"
 metafile = true
 
 [[files]]
-file = "mods/iris.pw.toml"
-hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
-metafile = true
-
-[[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "0bf81aa2fc480a17238a5ccea90ac6fbb0a782ece5f8ef082bae5e457d63636f"
 metafile = true
