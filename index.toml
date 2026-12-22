@@ -521,11 +521,6 @@ file = "mods/ioticblocks-neoforge-1.0.2.jar"
 hash = "8823e238abd35bfce151944feac85af2051b9e9b68b80b3fe5a029ecabf44543"
 
 [[files]]
-file = "mods/iris-flw-compat.pw.toml"
-hash = "ed85b2ed42beb6523223eef6f0ae397ed29f8059b2bf5aa08d8598de04865614"
-metafile = true
-
-[[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "0bf81aa2fc480a17238a5ccea90ac6fbb0a782ece5f8ef082bae5e457d63636f"
 metafile = true
