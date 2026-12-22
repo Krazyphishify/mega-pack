@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.megapack.sablefix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["RapierVoxelColliderBakeryMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

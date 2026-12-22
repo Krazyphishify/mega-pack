@@ -3,4 +3,8 @@ LICENSE*
 THIRD_PARTY.md
 .github/
 instance/
+<<<<<<< HEAD
 TEST_BRANCH.md
+=======
+tools/
+>>>>>>> main

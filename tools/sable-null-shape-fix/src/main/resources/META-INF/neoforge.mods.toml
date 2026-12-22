@@ -1,0 +1,19 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "Sable Null Shape Fix"
+description = "Stops Sable crashing the server when a block reports no collision shape (treats it as empty)."
+
+[[mixins]]
+config = "sable_null_shape_fix.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId = "sable"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
