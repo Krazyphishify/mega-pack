@@ -71,7 +71,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
-hash = "e11a84223227159e23977ee0eca06d27fa736dbe352236922ad450e66ad98812"
+hash = "2a442f329da69246cf2d4da4a36e7484c850dc0f158e6806c8caa5cb24b1b782"
 metafile = true
 
 [[files]]
@@ -87,6 +87,11 @@ metafile = true
 [[files]]
 file = "mods/betterdays.pw.toml"
 hash = "f567df6f58cbb28cd6e28dfa72dde29ed8c787afc6e4694c797b0896fa07c8f6"
+metafile = true
+
+[[files]]
+file = "mods/bluemap.pw.toml"
+hash = "f33a4720ef4f315b6d1f778039e9f7bdb8f5ef1b58a57d565c30fd1d8adee207"
 metafile = true
 
 [[files]]
@@ -150,6 +155,11 @@ hash = "7c9dbd761ce7b317ddb8e5532ade44ee3ca506d9577c0e64fcc27e0771e49833"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "68cc51e721e993a8b7a2cbaf45369933b22b07a9c82327ab14757ee10684aa81"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "508b001957acc74f5b66233d67a73aa877982f703ed1981367063c5ee0c8a92c"
 metafile = true
@@ -161,7 +171,7 @@ metafile = true
 
 [[files]]
 file = "mods/colorwheel.pw.toml"
-hash = "ea1413798a3891ae2c8b94d3917df777e3e4fd13be64729be5636614d8b9adaa"
+hash = "9064b903f2edd4284a01edc3071e10098209d693c501992f343f01d805a19228"
 metafile = true
 
 [[files]]
@@ -186,7 +196,7 @@ metafile = true
 
 [[files]]
 file = "mods/cool-rain-reforged.pw.toml"
-hash = "60a04c9629e1911b2529bd15c3de085c578f35d06e2ecb731dfeba82cfd91c99"
+hash = "1d83af685a971f62c99d85657c9b8c7f51daae0453a82d2c3cef355507953147"
 metafile = true
 
 [[files]]
@@ -919,12 +929,12 @@ metafile = true
 
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
-hash = "bbfd866436d2b96d5ced6b41fbd9c18fed52ef98e0f81362e86f45bd034d1602"
+hash = "32176f7ea943991bacda320b12f10eb9116ec3640531a461d1ffc10b1bc610e3"
 metafile = true
 
 [[files]]
 file = "mods/sound.pw.toml"
-hash = "04275b8f4799e54e01bea1829120d073693e88e91af0acb10b5b58724ed1e21b"
+hash = "5298077320fd9554f97e30b71a14f0acb4fe0c6bfa62dabece1fd370a4dcc02c"
 metafile = true
 
 [[files]]
@@ -1074,20 +1084,20 @@ hash = "f42472797ff9591300e55f750f1570c9adea284d12ce8e6a69081f33ad7f038b"
 
 [[files]]
 file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
-hash = "92b873f62ee5f13702757ed97e5dffc563c927a61cfc1a35204724b21790727a"
+hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
 metafile = true
 
 [[files]]
 file = "resourcepacks/create-touch-ups.pw.toml"
-hash = "e6416f67a95570fe3683918f5fd9d58e9e58790c14f4aa658d61e3b59685f544"
+hash = "958c79fb205250cc764670083030ae928470c6bfd92ba5c9d47ca7981cd35a14"
 metafile = true
 
 [[files]]
 file = "resourcepacks/create-ultra-pbr.pw.toml"
-hash = "726bedc39f402ea6043e6dc87bd58f170837bdb5907fa0af9d20935798109f41"
+hash = "e32f70affb27a059a39c250f67b979a98f2696ffde54d9265bfed50ff9b227e8"
 metafile = true
 
 [[files]]
 file = "resourcepacks/createnhancedisplay.pw.toml"
-hash = "d98375778f1e048f8af6c79a6cf4dd50314e5592739a154ba8bc82282dd79857"
+hash = "2ce297ce8ba510a6c40a3ed6aa655a720ec52d9d811afbd07e035d22db418bc8"
 metafile = true

@@ -1,6 +1,6 @@
 name = "Create Ultra"
 filename = "Create_Ultra_2.8.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/9wrMXul2/versions/JYLtWbwN/Create_Ultra_2.8.zip"

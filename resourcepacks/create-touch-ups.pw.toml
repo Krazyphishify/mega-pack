@@ -1,6 +1,6 @@
 name = "Create Touch-Ups"
 filename = "Create Touch-Ups v1.0.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/BmapKTHd/versions/aoJf3Iu6/Create%20Touch-Ups%20v1.0.zip"

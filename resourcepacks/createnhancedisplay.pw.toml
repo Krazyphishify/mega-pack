@@ -1,6 +1,6 @@
 name = "Create Enhanced Display"
 filename = "CreatEnhanceDisplay.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/J5EYn4B4/versions/SyJRU75W/CreatEnhanceDisplay.zip"
