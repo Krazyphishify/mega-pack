@@ -1,0 +1,13 @@
+name = "Create: Blaze Burner Fuels"
+filename = "create_blaze_burner_fuels-1.0.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/f3wjDYg6/versions/ANSLqvOI/create_blaze_burner_fuels-1.0.3-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "df4fd0d510ef06c4adbd842667f1e0e0e4cf698327f25ec3250346c494d7e965223b4349209e0f8bfc8599c15565f8f261ca08769ff9fbb07b3a98e34a99ce0a"
+
+[update]
+[update.modrinth]
+mod-id = "f3wjDYg6"
+version = "ANSLqvOI"

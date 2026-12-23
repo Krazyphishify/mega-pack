@@ -225,6 +225,11 @@ hash = "2aa588c0760e81c40fae4df29e14643ddb19d40474bf177206a8f687e70b953e"
 metafile = true
 
 [[files]]
+file = "mods/create-blaze-burner-fuels.pw.toml"
+hash = "334b2af06d24f9a2382d37589256c7beb406fe2641dee5255b40a74b6e84c0e1"
+metafile = true
+
+[[files]]
 file = "mods/create-ccbr.pw.toml"
 hash = "fc1f48024578276d6b7758c92c3f606f05a149662e938b9e48a9bffef900062c"
 metafile = true
@@ -240,8 +245,18 @@ hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
 metafile = true
 
 [[files]]
+file = "mods/create-copper-zinc.pw.toml"
+hash = "6585dd3b5e5827ef7a154c6f6a42b261fce089bfffe430c13e8c7df2e22f9c0f"
+metafile = true
+
+[[files]]
 file = "mods/create-curios-jetpack.pw.toml"
 hash = "2a25999abb1057febf7b631af2c849b4f5eb6a1af9de6b9476972908efa35246"
+metafile = true
+
+[[files]]
+file = "mods/create-deep-dark.pw.toml"
+hash = "59ca697b09cd2339e6bbd524828fed73fa842083846e950a555aa081fedb6c63"
 metafile = true
 
 [[files]]
@@ -252,6 +267,16 @@ metafile = true
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "7a7743852e044c84e7bfb7c0e1af1ab6160a92b80fa9a5b0bf9ed4151f844051"
+metafile = true
+
+[[files]]
+file = "mods/create-ironworks.pw.toml"
+hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
+metafile = true
+
+[[files]]
+file = "mods/create-more-additions.pw.toml"
+hash = "29cd046a1445f0cc2bc2b7e480d75f3c24f4671b6fd3558f10992db0025c45d2"
 metafile = true
 
 [[files]]
@@ -267,6 +292,11 @@ metafile = true
 [[files]]
 file = "mods/create-split-the-atom.pw.toml"
 hash = "d0948a734be81a06172dba28e1be9903c3b7ea1c73a59455487da31c584e249b"
+metafile = true
+
+[[files]]
+file = "mods/create-stone-generators.pw.toml"
+hash = "03618ecf9f2978422867cc0d8ed1809882b841129cd1a0b54eb0e4060ae661ce"
 metafile = true
 
 [[files]]
