@@ -1,0 +1,13 @@
+name = "Create: Crafts & (More) Additions"
+filename = "create_more_additions-2.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ib8iIkX3/versions/PIEUyOJw/create_more_additions-2.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "329786df0386aeff82fc3dd1741461cdb7a7938c026d68ddef388b621bc9caddf67e0b8c70e89c0dcce2e044146c7132c5085e94a14adaf6e5e5dbf714b9a849"
+
+[update]
+[update.modrinth]
+mod-id = "ib8iIkX3"
+version = "PIEUyOJw"
