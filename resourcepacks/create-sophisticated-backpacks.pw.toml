@@ -1,6 +1,6 @@
 name = "Create Style Sophisticated Backpacks"
 filename = "CreateSophBackpacks.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/srJbhHkf/versions/3WMwR0Mh/CreateSophBackpacks.zip"

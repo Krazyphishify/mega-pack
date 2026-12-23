@@ -1,6 +1,6 @@
 name = "Cool Rain Reforged"
 filename = "coolrain-1.21.1-NeoForge-1.0.2.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/IgftU6Mn/versions/SwSSfJQQ/coolrain-1.21.1-NeoForge-1.0.2.jar"
