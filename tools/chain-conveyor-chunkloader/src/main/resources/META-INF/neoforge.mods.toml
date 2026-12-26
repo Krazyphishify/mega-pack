@@ -1,0 +1,16 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "Chain Conveyor Chunk Loader"
+description = "Keeps the chunks that Create chain conveyor chains (and their Frogports) run through loaded, so package networks keep running when nobody is nearby."
+
+[[dependencies.${mod_id}]]
+modId = "create"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
