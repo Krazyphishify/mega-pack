@@ -155,6 +155,10 @@ hash = "2a12f40b8d0ddcfecef112fa7d04437d548e7371a88c2e568d049c5ac4fab666"
 metafile = true
 
 [[files]]
+file = "mods/chain-conveyor-chunkloader-neoforge-1.21.1-1.0.0.jar"
+hash = "b78a5ee478d3b83e5894fedc452e0b2afae0c9140f58bc8618b11397bf0bb700"
+
+[[files]]
 file = "mods/charm-of-undying.pw.toml"
 hash = "40635b02b62208f82e1e7fb090640b4e8f58a1f382b5bf88db4b5971a7c96f9d"
 metafile = true
