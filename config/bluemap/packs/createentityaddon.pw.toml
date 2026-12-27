@@ -1,0 +1,8 @@
+name = "BluemapCreateEntityAddon"
+filename = "createentityaddon-1.4.0-5.7.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/TaJOfqZg/versions/4tceWJCt/createentityaddon-1.4.0-5.7.jar"
+hash-format = "sha256"
+hash = "7b820f8812ba2e87121767e9eda82e5dd071417af0bc8119a0d9c86ff962426e"

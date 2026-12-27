@@ -1,0 +1,8 @@
+name = "BlueMapModelLoaders"
+filename = "bluemapmodelloaders-neoforge-0.2.2.jar"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/Krazyphishify/mega-pack/main/server-files/bluemapmodelloaders-neoforge-0.2.2.jar"
+hash-format = "sha256"
+hash = "15b1753b543134479d6ca0a7b039b2829d1a1a4927ed5d40c79c6bb1ab2ef7b5"

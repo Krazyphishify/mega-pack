@@ -1,0 +1,8 @@
+name = "BlueMap Create Resource Pack"
+filename = "BlueMap-Create-Resource-Pack.zip"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/Krazyphishify/mega-pack/main/server-files/BlueMap-Create-Resource-Pack.zip"
+hash-format = "sha256"
+hash = "f5436b83a7686ec105f73a9617a71187e1a155613f6e59e7ac9a91ab9d09f88d"
