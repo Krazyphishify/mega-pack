@@ -5,6 +5,26 @@ file = "config/betterdays-common.toml"
 hash = "28cfb1503a0214556eaa53c8c9e996998e2c3d6acc84b4c15ce82738804985e7"
 
 [[files]]
+file = "config/bluemap/packs/bluemap-create-resource-pack.pw.toml"
+hash = "3417fef0a9802a2cf49a02fd4b541f2cab257c2f40218eaa70adbd5f9c113cd6"
+metafile = true
+
+[[files]]
+file = "config/bluemap/packs/bluemap-x-ad-astra.pw.toml"
+hash = "c33905e9092f8c1d32fed2671a0172fcb2693a687ccd90d68ea7a1eb1fb561a3"
+metafile = true
+
+[[files]]
+file = "config/bluemap/packs/bluemap-x-sophisticatedbackpacks.pw.toml"
+hash = "ce99e8dafbfebf019b5cc1eaaa170b9edfc9ebcb9b01816eb7052f988b952c15"
+metafile = true
+
+[[files]]
+file = "config/bluemap/packs/createentityaddon.pw.toml"
+hash = "333e43afba7f157f69a870a68f73aa531cfba1e698b7766c7b71e763bcc477c3"
+metafile = true
+
+[[files]]
 file = "mods/ad-astra.pw.toml"
 hash = "5386763a89493ea2c4ab581e66ace9317641e4c6c5f094769b13e83b1f6be7aa"
 metafile = true
@@ -75,6 +95,11 @@ hash = "4df17998240052dd23eb622567e87f41068ce0d7810cd189cd09ed248f55e8e3"
 metafile = true
 
 [[files]]
+file = "mods/bclib-neoforge.pw.toml"
+hash = "57cf2adb41f0a1c6d9534d6827806ec383b0ff8e6d2305a1697248fda0287e13"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "2a442f329da69246cf2d4da4a36e7484c850dc0f158e6806c8caa5cb24b1b782"
 metafile = true
@@ -95,8 +120,18 @@ hash = "f567df6f58cbb28cd6e28dfa72dde29ed8c787afc6e4694c797b0896fa07c8f6"
 metafile = true
 
 [[files]]
+file = "mods/betterend-neoforge.pw.toml"
+hash = "bece85005ccf6c652c5f9f9a7117f1dd301495cbad709c3d64bf875ddbc33395"
+metafile = true
+
+[[files]]
 file = "mods/bluemap.pw.toml"
 hash = "f33a4720ef4f315b6d1f778039e9f7bdb8f5ef1b58a57d565c30fd1d8adee207"
+metafile = true
+
+[[files]]
+file = "mods/bluemapmodelloaders.pw.toml"
+hash = "98613c54b176faa8ad05bf3a4c1c87e443c0c33f4b21e577f8aedd133d57ebc1"
 metafile = true
 
 [[files]]
@@ -251,6 +286,11 @@ metafile = true
 [[files]]
 file = "mods/create-blaze-burner-fuels.pw.toml"
 hash = "334b2af06d24f9a2382d37589256c7beb406fe2641dee5255b40a74b6e84c0e1"
+metafile = true
+
+[[files]]
+file = "mods/create-bluemap.pw.toml"
+hash = "126a46aca4f5225d6b08094716def2da67aa9b3fe6fd64a05478f7dc0aeb4e63"
 metafile = true
 
 [[files]]
@@ -1016,8 +1056,18 @@ file = "mods/world-casting-neoforge-1.21.1-0.0.1-11.jar"
 hash = "a2fb7f109371aaffe67735e3d9690f9bf9f6e74d7df5885fe22a77afac19c052"
 
 [[files]]
+file = "mods/worldweaver-neoforge.pw.toml"
+hash = "5f8e0a5b7387198a03a60fca21d36c67ecb19ac1e06f3e10d8b072f681aa7ec7"
+metafile = true
+
+[[files]]
 file = "mods/wthit.pw.toml"
 hash = "466088282683d912283fdc481bebbe0cf3a9aa6c7d630ba37fa44cdde3c1f0c2"
+metafile = true
+
+[[files]]
+file = "mods/wunderlib-neoforge.pw.toml"
+hash = "98bb64a128df01ee47e8814acba00c72c298b3f69bb543de90e915b111c2b4ac"
 metafile = true
 
 [[files]]

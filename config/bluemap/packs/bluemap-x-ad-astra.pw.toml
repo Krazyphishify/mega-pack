@@ -1,0 +1,8 @@
+name = "Bluemap x Ad Astra"
+filename = "Adastra.bluemap.zip"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/8O0Uk1ly/versions/eIEmNI8Q/Adastra.bluemap.zip"
+hash-format = "sha256"
+hash = "53a59c8e3590b99a55f0ac57108a375d488773840687300730293ee57fbdcabd"

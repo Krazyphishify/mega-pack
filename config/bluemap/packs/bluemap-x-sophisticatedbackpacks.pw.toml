@@ -1,0 +1,8 @@
+name = "Bluemap x SophisticatedBackpacks"
+filename = "SophisticatedBackpacks.Bluemap.zip"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/4o7rAIMu/versions/vgZJVwYp/SophisticatedBackpacks.Bluemap.zip"
+hash-format = "sha256"
+hash = "88dc40a8137c246d30f5226e413385bcd9f83159aa99d24ef7e5ad3f6264684a"
