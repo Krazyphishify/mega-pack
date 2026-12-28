@@ -1,0 +1,8 @@
+name = "MoreIotas"
+filename = "moreiotas-0.1.1-1.21.1-devel-pre-4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.28.3/moreiotas-0.1.1-1.21.1-devel-pre-4.jar"
+hash-format = "sha256"
+hash = "0f420e1c5639b751ca805323d8deb945ffd0e047851e2a81b7b1bc619b92f23b"

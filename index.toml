@@ -725,8 +725,9 @@ hash = "3127b2ce84cb0d4adfa67df00e446c2bb428d926ba497cf9378583e5e92767b5"
 metafile = true
 
 [[files]]
-file = "mods/moreiotas-0.1.1-1.21.1-devel-pre-4-hex68.jar"
-hash = "520167da411bc94d24e3ef71c103bde15bce4077f3619e3efeb02d8c55850a08"
+file = "mods/moreiotas.pw.toml"
+hash = "78f8f1230f0fedb1ca0157254c253f462641865edc77e0e2b3d747c7fecd9eb7"
+metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
