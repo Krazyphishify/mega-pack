@@ -567,7 +567,7 @@ metafile = true
 
 [[files]]
 file = "mods/hexpose.pw.toml"
-hash = "e16d59109da9e89f9447a22f3c36051707b997f38a2517ba0f13a6f566e03e58"
+hash = "e4462269097ff3312f9fb8cbfc4cfe46f037fab73d3a34c4a5b37dd364e95658"
 metafile = true
 
 [[files]]
