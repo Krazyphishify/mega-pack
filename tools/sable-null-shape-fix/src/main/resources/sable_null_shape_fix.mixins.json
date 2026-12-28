@@ -5,7 +5,8 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "RapierVoxelColliderBakeryMixin",
-    "BlockStateBaseNullShapeMixin"
+    "BlockStateBaseNullShapeMixin",
+    "HexcassettesLoadFixMixin"
   ],
   "injectors": {
     "defaultRequire": 0

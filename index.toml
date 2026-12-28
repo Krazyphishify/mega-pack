@@ -883,8 +883,8 @@ hash = "6d3f0dea5a41296ad842484c22b9086308c8154b53e525fe8849da0767a6c379"
 metafile = true
 
 [[files]]
-file = "mods/sable-null-shape-fix-neoforge-1.21.1-1.2.0.jar"
-hash = "96965a38fa26a831f499835b2fd5404a8da12f2bdfe93036556d19b892230a77"
+file = "mods/sable-null-shape-fix-neoforge-1.21.1-1.3.0.jar"
+hash = "891afcfb7183084c97b66db48260fda477b604ffaf2567dc4485d08497a5b886"
 
 [[files]]
 file = "mods/sable.pw.toml"
