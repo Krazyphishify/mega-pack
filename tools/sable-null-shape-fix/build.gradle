@@ -16,3 +16,8 @@ processResources {
 	inputs.properties props
 	filesMatching('META-INF/neoforge.mods.toml') { expand props }
 }
+
+dependencies {
+	// Hex Casting is only needed at compile time; the readability patterns only load when it is installed
+	compileOnly files('libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-68.jar')
+}
