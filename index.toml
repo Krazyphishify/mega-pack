@@ -1130,6 +1130,26 @@ file = "moonlight-global-datapacks/mega_pack_fixes/data/cnbridge/recipe/dimensio
 hash = "d49135196f515d2ba77cf13c7abec12135fb5030a8d2f500a9760a81d8a3c4a3"
 
 [[files]]
+file = "moonlight-global-datapacks/mega_pack_fixes/data/endrem/loot_table/minecraft/entities/elder_guardian.json"
+hash = "66a3fdbe06042de3c2d53edab9c77739e00a195962950292244f6b0620f3ec7e"
+
+[[files]]
+file = "moonlight-global-datapacks/mega_pack_fixes/data/endrem/loot_table/minecraft/entities/evoker.json"
+hash = "4c96275c4744e301691dd18b7203922f9de8d46962baee9382aa80276c400e90"
+
+[[files]]
+file = "moonlight-global-datapacks/mega_pack_fixes/data/endrem/loot_table/minecraft/entities/skeleton_horse.json"
+hash = "f88eea9eb86f6b312ccd68d681cc1f79448ebfc9ea1b2057dd9e4b31b61de221"
+
+[[files]]
+file = "moonlight-global-datapacks/mega_pack_fixes/data/endrem/loot_table/minecraft/entities/witch.json"
+hash = "ded3de41c09808402c84a860d8f6b2e0b85f487b579d22040a9dfeda0ec5ee0b"
+
+[[files]]
+file = "moonlight-global-datapacks/mega_pack_fixes/data/endrem/loot_table/minecraft/entities/wither.json"
+hash = "7f7f9a28149629f66efe00e9a61631eeb03c17cb3525f838dc52895723ff4fac"
+
+[[files]]
 file = "moonlight-global-datapacks/mega_pack_fixes/pack.mcmeta"
 hash = "f42472797ff9591300e55f750f1570c9adea284d12ce8e6a69081f33ad7f038b"
 
