@@ -3,6 +3,6 @@ filename = "hexpose-neoforge-1.21.1-3.0.0+neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.11/hexpose-neoforge-1.21.1-3.0.0%2Bneoforge-1.21.1.jar"
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.28/hexpose-neoforge-1.21.1-3.0.0%2Bneoforge-1.21.1.jar"
 hash-format = "sha256"
-hash = "33441d6510e7790e2c002eb8e9c71f63500c0ff55a60835769b8c77be4b885de"
+hash = "adb44bb56247bd31aa48874b914c506ce8440f19b7b535ef0b9bac8308c52cce"
