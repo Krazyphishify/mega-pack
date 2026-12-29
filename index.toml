@@ -484,6 +484,11 @@ hash = "5a8259b2b2d862f163efd7d862c941bf7c140631c993b73c19badf2486981136"
 metafile = true
 
 [[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
 file = "mods/feywild.pw.toml"
 hash = "a58eb8fb86435766e9d707c2628a4c6e2913f02d0f85e15179aaac2ad1d7cf8c"
 metafile = true
@@ -717,6 +722,11 @@ metafile = true
 [[files]]
 file = "mods/mod-menu-neoforge-edition.pw.toml"
 hash = "11588d30edf5e84668490f304ec620bbcde09c06b6b0547276d724fb2ba018bd"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
 
 [[files]]
