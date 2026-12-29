@@ -1,0 +1,10 @@
+name = "Create Expeditions"
+filename = "create_expeditions-0.9.2.2.jar"
+side = "both"
+
+# Downloaded straight from CurseForge's own file server, as the mod's license asks.
+# Official page: https://www.curseforge.com/minecraft/mc-mods/create-expeditions
+[download]
+url = "https://mediafilez.forgecdn.net/files/10515/205/create_expeditions-0.9.2.2.jar"
+hash-format = "sha256"
+hash = "a9ccd16c1263f9889cd869bc007f696b0fc145cab436679a2df5b05a1773f7c9"

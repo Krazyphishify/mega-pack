@@ -33,4 +33,6 @@ Each mod is a `mods/*.pw.toml` file that points at its download (Modrinth, Curse
 
 A few jars aren't on Modrinth or CurseForge, so they're stored here directly (see [THIRD_PARTY.md](THIRD_PARTY.md)).
 
+[Create: Expeditions](https://www.curseforge.com/minecraft/mc-mods/create-expeditions) by Quinn White blocks automatic CurseForge downloads, so its entry downloads the unmodified jar straight from CurseForge's own file server, as its license asks. The jar is never stored in this repo.
+
 Not included yet: configs, resource packs and shader packs. They can be added later under `config/` etc. and will sync the same way.

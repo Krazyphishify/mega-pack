@@ -334,6 +334,11 @@ hash = "7a7743852e044c84e7bfb7c0e1af1ab6160a92b80fa9a5b0bf9ed4151f844051"
 metafile = true
 
 [[files]]
+file = "mods/create-expeditions.pw.toml"
+hash = "baaabc0f433aebea27cb7eb85ca4eacc38c628b6d33b170d56ac20df384877f9"
+metafile = true
+
+[[files]]
 file = "mods/create-ironworks.pw.toml"
 hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
