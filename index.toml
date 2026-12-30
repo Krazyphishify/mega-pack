@@ -239,11 +239,6 @@ hash = "690f6fb24f9c0dc8bb59fa1aa7865f453da9b872acff8148864ff1a33cafa75f"
 metafile = true
 
 [[files]]
-file = "mods/cool-rain-reforged.pw.toml"
-hash = "1d83af685a971f62c99d85657c9b8c7f51daae0453a82d2c3cef355507953147"
-metafile = true
-
-[[files]]
 file = "mods/copycats.pw.toml"
 hash = "68893e160a4aafaa2f33e9398ea2bc1d4845e1699ed686df7ddc6e8d73afbdba"
 metafile = true
@@ -901,11 +896,6 @@ metafile = true
 [[files]]
 file = "mods/ruminate.pw.toml"
 hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
-metafile = true
-
-[[files]]
-file = "mods/sable-cool-rain.pw.toml"
-hash = "6d3f0dea5a41296ad842484c22b9086308c8154b53e525fe8849da0767a6c379"
 metafile = true
 
 [[files]]
