@@ -1,0 +1,8 @@
+name = "Special Efhexs"
+filename = "efhexs-neoforge-1.21.1-1.0.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Krazyphishify/hex-addon-ports/releases/download/v2026.12.30/efhexs-neoforge-1.21.1-1.0.0%2Bneoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "8c30dd192006031eee23e69ab12a1a9b1cf8803da35e9335081301c3a921a668"
