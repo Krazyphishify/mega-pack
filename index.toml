@@ -429,9 +429,8 @@ hash = "71b7512a51350fe51d46cedcae80c4e9952603990ff511cb8b6b441b38441d97"
 metafile = true
 
 [[files]]
-file = "mods/efhexs.pw.toml"
-hash = "26cb24ac56fe3cd3f3c38c28b13ea4caa0c5b2b5c3407be8c856554b77f0b6a4"
-metafile = true
+file = "mods/efhexs-neoforge-1.21.1-1.0.0+neoforge-1.21.1.jar"
+hash = "759e33f8c87ac19d5bc5b60bae7963bb0ce3df267a94b5e763049f842aed2e7f"
 
 [[files]]
 file = "mods/elytra-slot.pw.toml"
