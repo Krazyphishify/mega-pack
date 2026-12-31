@@ -14,6 +14,18 @@ The pre-launch command (Edit → Settings → Custom commands) is:
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Krazyphishify/mega-pack/main/pack.toml
 ```
 
+
+## Mega Pack Lite (for slower computers)
+
+The same pack and the same server, without the heavy visual and sound extras: no shaders (Iris), no Distant Horizons, no entity model/texture mods, no Sound Physics or extra ambience, and none of the texture packs. Performance mods like Sodium, ModernFix and Entity Culling stay in.
+
+1. Download [`instance/Mega-Pack-Lite.zip`](https://github.com/Krazyphishify/mega-pack/raw/main/instance/Mega-Pack-Lite.zip).
+2. In Prism: **Add Instance → Import → choose the zip → OK**. It's set to use up to 6 GB of RAM.
+3. Launch it and join the server as usual.
+
+Already have the normal pack installed? Instead of a new instance, change the pre-launch command (Edit → Settings → Custom commands) to end in `/lite/pack.toml` instead of `/main/pack.toml`. The next launch removes the extras.
+
+Lite is rebuilt automatically from the main pack on every update (the `lite` branch), so it never falls behind. The list of what it leaves out is [`lite/exclude.txt`](lite/exclude.txt).
 ## Updating the pack (maintainers)
 
 Get the `packwiz` CLI (`go install github.com/packwiz/packwiz@latest`), then:
