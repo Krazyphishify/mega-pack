@@ -353,6 +353,11 @@ hash = "408bc205d7c23a5803266f69f57921bc014814d9a62927f6221e611c8cb7f9f5"
 metafile = true
 
 [[files]]
+file = "mods/create-offsite.pw.toml"
+hash = "2dcbc392e95c95cf4717ddb5f9e7007882ea64b2aa31ef04df73a4589057dc2f"
+metafile = true
+
+[[files]]
 file = "mods/create-power-loader.pw.toml"
 hash = "9954f54a73f420d38678105a44f7dca3b4f4f7e838e2eeeb316aafbe94185c07"
 metafile = true
