@@ -1,0 +1,31 @@
+# Files the "Mega Pack Lite" build leaves out. One path per line, relative to the repo root.
+# Everything else in main is copied as is, so Lite always matches the main pack otherwise.
+
+# Shaders and distant terrain (the biggest costs)
+mods/irisshaders.pw.toml
+mods/colorwheel.pw.toml
+mods/distanthorizons.pw.toml
+
+# Entity model/texture changes
+mods/entity-model-features.pw.toml
+mods/entitytexturefeatures.pw.toml
+
+# Extra sound processing and ambience
+mods/sound-physics-remastered.pw.toml
+mods/cool-rain-reforged.pw.toml
+mods/sable-cool-rain.pw.toml
+mods/dripsounds.pw.toml
+mods/sound.pw.toml
+
+# Visual extras
+mods/not-enough-animations.pw.toml
+mods/lightaura.pw.toml
+mods/smooth-skies.pw.toml
+mods/shadow-drop.pw.toml
+mods/punchy-fpa.pw.toml
+
+# Texture packs (Create Ultra is a high-resolution PBR pack)
+resourcepacks/create-ultra-pbr.pw.toml
+resourcepacks/create-touch-ups.pw.toml
+resourcepacks/createnhancedisplay.pw.toml
+resourcepacks/create-sophisticated-backpacks.pw.toml

@@ -6,3 +6,4 @@ instance/
 TEST_BRANCH.md
 tools/
 server-files/
+lite/

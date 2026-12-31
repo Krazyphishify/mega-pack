@@ -1,0 +1,45 @@
+name: Build Lite pack
+
+# Rebuilds the "lite" branch from main on every push: main minus the files in lite/exclude.txt.
+# Players on Mega Pack Lite point their updater at the lite branch's pack.toml.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: lite
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  lite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@latest
+
+      - name: Build lite from main
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B lite
+          grep -vE '^\s*(#|$)' lite/exclude.txt | while read -r path; do
+            if [ -e "$path" ]; then git rm -q "$path"; else echo "::warning::$path is listed in lite/exclude.txt but isn't in the pack"; fi
+          done
+          sed -i 's/^name = .*/name = "Mega Pack Lite"/' pack.toml
+          "$(go env GOPATH)/bin/packwiz" refresh
+          git add -A
+          git commit -q -m "Mega Pack Lite from main ${GITHUB_SHA::7}"
+          git push -f origin lite
