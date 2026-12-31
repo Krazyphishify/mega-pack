@@ -25,6 +25,10 @@ hash = "333e43afba7f157f69a870a68f73aa531cfba1e698b7766c7b71e763bcc477c3"
 metafile = true
 
 [[files]]
+file = "config/immediatelyfast.json"
+hash = "ec75acf4d8b7da7c4083d5a32b6cb18f513b1bc5e792d257ccc6a43506fdccae"
+
+[[files]]
 file = "mods/ad-astra.pw.toml"
 hash = "5386763a89493ea2c4ab581e66ace9317641e4c6c5f094769b13e83b1f6be7aa"
 metafile = true
