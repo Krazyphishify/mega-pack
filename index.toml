@@ -223,11 +223,6 @@ hash = "f7d547de33e1b60f95eb97c4395e8876d480c4309ddb3524f870a24b04cdf812"
 metafile = true
 
 [[files]]
-file = "mods/colorwheel.pw.toml"
-hash = "9064b903f2edd4284a01edc3071e10098209d693c501992f343f01d805a19228"
-metafile = true
-
-[[files]]
 file = "mods/comfortable-campfires.pw.toml"
 hash = "d69d5409819c898096d35e956cc0d279a357e24b4f792bb7250f208645684d4f"
 metafile = true
@@ -245,11 +240,6 @@ metafile = true
 [[files]]
 file = "mods/controlling.pw.toml"
 hash = "690f6fb24f9c0dc8bb59fa1aa7865f453da9b872acff8148864ff1a33cafa75f"
-metafile = true
-
-[[files]]
-file = "mods/cool-rain-reforged.pw.toml"
-hash = "1d83af685a971f62c99d85657c9b8c7f51daae0453a82d2c3cef355507953147"
 metafile = true
 
 [[files]]
@@ -418,11 +408,6 @@ hash = "251b7735629413d6d8c5dbf3da8e3f4a4472526dafe9a9446c9aca3b99b5620d"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
-metafile = true
-
-[[files]]
 file = "mods/double-doors.pw.toml"
 hash = "a56c82036592fe7c0972b1c6655f57d2b713d03bd49d5ef3d9bdb341b3ed7869"
 metafile = true
@@ -430,11 +415,6 @@ metafile = true
 [[files]]
 file = "mods/dramatic-doors.pw.toml"
 hash = "ebdabdd9cf11e9dc5c1ddafc492c7e1e3fe1ffe5360697c05db121bb22b7d6b0"
-metafile = true
-
-[[files]]
-file = "mods/dripsounds.pw.toml"
-hash = "71b7512a51350fe51d46cedcae80c4e9952603990ff511cb8b6b441b38441d97"
 metafile = true
 
 [[files]]
@@ -463,18 +443,8 @@ hash = "ec8b8f97195e49f8c0542646078bae2c436afcc459c512c6be6554e21b04be62"
 metafile = true
 
 [[files]]
-file = "mods/entity-model-features.pw.toml"
-hash = "6755982ee5b9bd09286ed85332913fb5e63a2f331b2b19fba9996abc15f482c1"
-metafile = true
-
-[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
-metafile = true
-
-[[files]]
-file = "mods/entitytexturefeatures.pw.toml"
-hash = "45ea39b0e80c92b5f39a08b7e49101cd9540b523e87d618dc6a8f458950c6539"
 metafile = true
 
 [[files]]
@@ -639,11 +609,6 @@ file = "mods/ioticblocks-neoforge-1.0.2.jar"
 hash = "8823e238abd35bfce151944feac85af2051b9e9b68b80b3fe5a029ecabf44543"
 
 [[files]]
-file = "mods/irisshaders.pw.toml"
-hash = "0bf81aa2fc480a17238a5ccea90ac6fbb0a782ece5f8ef082bae5e457d63636f"
-metafile = true
-
-[[files]]
 file = "mods/jei.pw.toml"
 hash = "3406b3e3a3ec4c33130569822931c67de8bd4078969d4e065e13fe5205e2123e"
 metafile = true
@@ -681,11 +646,6 @@ metafile = true
 [[files]]
 file = "mods/lessertp.pw.toml"
 hash = "d756da0f6c7f4a6a7ef68c323cfd0cbb4c31e1e7f919f2d47c1565f5e8c2c60f"
-metafile = true
-
-[[files]]
-file = "mods/lightaura.pw.toml"
-hash = "00f603823255850c4703b046d23649cd644de33e3202acc59a4a4b4342a549ae"
 metafile = true
 
 [[files]]
@@ -814,11 +774,6 @@ hash = "99a253829321625f67fdd2cacee857c4c4569c9a6a14e7adb0eed6ca7ea02dd3"
 metafile = true
 
 [[files]]
-file = "mods/not-enough-animations.pw.toml"
-hash = "0d92009b8e9ca228d8678d01cf13fcaf56077110daf0c8462f3f2b934ab9b15a"
-metafile = true
-
-[[files]]
 file = "mods/o123456789.pw.toml"
 hash = "b5f2fabb3f60437ffb4cad44215319eaddd7a4998bab9e9ff1f5734c855cc4d1"
 metafile = true
@@ -878,11 +833,6 @@ hash = "b9263ed59d902060a42e471bf4bcfec1e72f775238d64afad971e46eb6f1b472"
 metafile = true
 
 [[files]]
-file = "mods/punchy-fpa.pw.toml"
-hash = "0438fc41bf82db97c9e382177c54c9b7974d1e2419e73bbcc8e5c70183b16ca2"
-metafile = true
-
-[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "342d99ff66bf69ee936ecf06fcf95f2f1e930b5225169774e3d9ca6b2e6c1b1d"
 metafile = true
@@ -918,11 +868,6 @@ hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
 metafile = true
 
 [[files]]
-file = "mods/sable-cool-rain.pw.toml"
-hash = "6d3f0dea5a41296ad842484c22b9086308c8154b53e525fe8849da0767a6c379"
-metafile = true
-
-[[files]]
 file = "mods/sable-null-shape-fix-neoforge-1.21.1-1.4.0.jar"
 hash = "c55e44025cce49a0f0e9a4bb8d3572187ae22fa2d039a3e7316f844c79cedbff"
 
@@ -952,11 +897,6 @@ hash = "d28e10ffe5ab7a72f6d78e0f23562d6870827af7c00d9d91beb903d91ee80c3c"
 metafile = true
 
 [[files]]
-file = "mods/shadow-drop.pw.toml"
-hash = "1626320e230e3daa8f48e052c48b095a893a566e8b4526e04b0175179d9ed9ef"
-metafile = true
-
-[[files]]
 file = "mods/simply-tooltips.pw.toml"
 hash = "847459544408f4a33a99c10346f09c867009c3d67c0fde0d58581665fb890f26"
 metafile = true
@@ -974,11 +914,6 @@ metafile = true
 [[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "96240588bf2e3a0a582b39e3f8504286eab87eb6dbba110f4082fb41d593424a"
-metafile = true
-
-[[files]]
-file = "mods/smooth-skies.pw.toml"
-hash = "c72b91025f181cfc270c16b6d039ecf35e0c38721b0be2213d9af29a2a78880b"
 metafile = true
 
 [[files]]
@@ -1014,16 +949,6 @@ metafile = true
 [[files]]
 file = "mods/sound-controller.pw.toml"
 hash = "0edaa6825f0d565d0013b8c27f7e5b6104919f3a01be6cdf8c0dba9c04ad8c1e"
-metafile = true
-
-[[files]]
-file = "mods/sound-physics-remastered.pw.toml"
-hash = "32176f7ea943991bacda320b12f10eb9116ec3640531a461d1ffc10b1bc610e3"
-metafile = true
-
-[[files]]
-file = "mods/sound.pw.toml"
-hash = "5298077320fd9554f97e30b71a14f0acb4fe0c6bfa62dabece1fd370a4dcc02c"
 metafile = true
 
 [[files]]
@@ -1197,23 +1122,3 @@ hash = "7f7f9a28149629f66efe00e9a61631eeb03c17cb3525f838dc52895723ff4fac"
 [[files]]
 file = "moonlight-global-datapacks/mega_pack_fixes/pack.mcmeta"
 hash = "f42472797ff9591300e55f750f1570c9adea284d12ce8e6a69081f33ad7f038b"
-
-[[files]]
-file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
-hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
-metafile = true
-
-[[files]]
-file = "resourcepacks/create-touch-ups.pw.toml"
-hash = "958c79fb205250cc764670083030ae928470c6bfd92ba5c9d47ca7981cd35a14"
-metafile = true
-
-[[files]]
-file = "resourcepacks/create-ultra-pbr.pw.toml"
-hash = "e32f70affb27a059a39c250f67b979a98f2696ffde54d9265bfed50ff9b227e8"
-metafile = true
-
-[[files]]
-file = "resourcepacks/createnhancedisplay.pw.toml"
-hash = "2ce297ce8ba510a6c40a3ed6aa655a720ec52d9d811afbd07e035d22db418bc8"
-metafile = true
