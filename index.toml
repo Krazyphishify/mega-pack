@@ -354,7 +354,11 @@ metafile = true
 
 [[files]]
 file = "mods/create-offsite.pw.toml"
+<<<<<<< HEAD
 hash = "2dcbc392e95c95cf4717ddb5f9e7007882ea64b2aa31ef04df73a4589057dc2f"
+=======
+hash = "1f42b31d59c818e0f055268ef9176015b512fc2c5d915a713a9e3d5e976545b4"
+>>>>>>> main
 metafile = true
 
 [[files]]
@@ -666,6 +670,11 @@ metafile = true
 [[files]]
 file = "mods/landmarks.pw.toml"
 hash = "58684ca666cab8992bdebfeae097b55a78acc9f95dc28a84027623ffde768f4b"
+metafile = true
+
+[[files]]
+file = "mods/lanisgambit.pw.toml"
+hash = "72df3a6927b28f90abfd13ce093f1f47ede8d4412d68017984cdfb9d4a564ec1"
 metafile = true
 
 [[files]]

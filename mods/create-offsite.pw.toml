@@ -1,8 +1,8 @@
 name = "Create: Off-Site"
-filename = "create-offsite-neoforge-1.21.1-0.8.0.jar"
+filename = "create-offsite-neoforge-1.21.1-0.10.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Krazyphishify/create-offsite/releases/download/v0.8.0/create-offsite-neoforge-1.21.1-0.8.0.jar"
+url = "https://github.com/Krazyphishify/create-offsite/releases/download/v0.10.0/create-offsite-neoforge-1.21.1-0.10.0.jar"
 hash-format = "sha256"
-hash = "c6981b559ccc9f1d1154a0163372ad6cab2cb7d9fc5f76defdf2b8aac9e6e34e"
+hash = "b7e60eff1e560e345d953779e86a11c88653b83dd0407e586fef74c4c96516d9"
