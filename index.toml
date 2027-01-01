@@ -359,7 +359,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-offsite.pw.toml"
-hash = "2dcbc392e95c95cf4717ddb5f9e7007882ea64b2aa31ef04df73a4589057dc2f"
+hash = "135b4953d8eb5c75c55d3d305c7e5d37bf9c6146cae9d5da4bb8e89802f7b6fa"
 metafile = true
 
 [[files]]
