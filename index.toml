@@ -669,6 +669,11 @@ hash = "58684ca666cab8992bdebfeae097b55a78acc9f95dc28a84027623ffde768f4b"
 metafile = true
 
 [[files]]
+file = "mods/lanisgambit.pw.toml"
+hash = "72df3a6927b28f90abfd13ce093f1f47ede8d4412d68017984cdfb9d4a564ec1"
+metafile = true
+
+[[files]]
 file = "mods/leaf-me-alone.pw.toml"
 hash = "d614178c48d3146d95d6c68b26deef75efd5dba90f83a3f48a0384bed2b77bb5"
 metafile = true
